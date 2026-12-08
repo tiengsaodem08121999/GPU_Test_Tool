@@ -1,0 +1,34 @@
+﻿
+=== THÔNG TIN =============================================================
+Máy         : DESKTOP-PT6B95P   |   Windows 10 Pro 22H2 (build 19045)
+Thời gian   : 2026-12-08 14:34:31   |   Chế độ: info
+GPU         : NVIDIA GeForce GTX 1080  (VEN_10DE DEV_1B80)
+VRAM (DXGI) : 8,059 MB
+Driver      : 560.94   |   VBIOS: 86.04.60.00.60
+Compute cap : 6.1
+VRAM (smi)  : 8192 MiB
+Công suất   : limit 210.00 W | mặc định 210.00 W | max 220.00 W
+Xung max    : core 1961 MHz | mem 5005 MHz
+PCIe        : max Gen3 x16  (GPU hỗ trợ Gen3, mainboard Gen4)
+Báo hãm xung: clocks_event_reasons
+BAR1        : 256 MiB  => Resizable BAR TẮT
+Nhánh test  : NVIDIA - Nhánh A (GTX 10/16, RTX 20/30)
+Dòng chip   : Pascal (GTX 10)
+Giám sát    : nvidia-smi
+
+=== LỊCH SỬ LỖI DRIVER / PHẦN CỨNG (30 ngày) ==============================
+  [OK  ] Event Log 30 ngày: Không có lỗi driver đồ hoạ / WHEA
+
+=== ĐÁNH GIÁ THEO NHÁNH: NVIDIA - Nhánh A (GTX 10/16, RTX 20/30) ==========
+
+=== KIỂM TRA TAY BỔ SUNG (NVIDIA - Nhánh A (GTX 10/16, RTX 20/30)) ========
+  - Card 10/16/20/30 thường đã 4-9 năm: nhiệt > 80°C khi quạt > 70% => thay keo tản nhiệt + pad VRAM.
+  - Nghe quạt: tiếng rè/lạch cạch = hỏng bạc đạn. Quan sát cánh quạt có quay đều khi tải không.
+  - Card cũ/ đã qua đào coin: xem chân PCIe có ố/oxy hoá, ốc tản nhiệt có dấu tháo, VBIOS có bị mod (GPU-Z).
+  - Kết luận cuối nên kèm 1 test hình (game/3DMark/FurMark 10 phút) để bắt lỗi artifact hiển thị (sọc, chấm, nhấp nháy).
+
+=== KẾT LUẬN ==============================================================
+
+  >>> NVIDIA GeForce GTX 1080 : ĐẠT (PASS) <<<
+
+Log: C:\Users\Qitek\Downloads\GPU_Test_Tool\logs\GPUTest_DESKTOP-PT6B95P_20261208_143431.txt

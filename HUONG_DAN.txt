@@ -1,0 +1,50 @@
+GPU / VRAM TEST TOOL - HƯỚNG DẪN NHANH
+=======================================
+
+CHẠY
+  Cách 1: double-click GPU_TEST.bat  -> chọn GPU, chọn chế độ.
+  Cách 2: mở cmd tại thư mục này:
+      GPU_TEST.bat                    (menu)
+      GPU_TEST.bat standard           (chạy luôn chế độ tiêu chuẩn)
+      GPU_TEST.bat quick gpu=1        (test GPU số 1, chế độ nhanh)
+      GPU_TEST.bat stress minutes=20  (chỉ stress 20 phút)
+      GPU_TEST.bat long nopause       (chạy dài, không chờ phím - dùng cho script)
+  Không cần cài đặt, không cần quyền Admin. Cần: Windows 10/11 + driver GPU đã cài.
+  Copy nguyên thư mục sang USB là dùng được. Nếu mất GpuTest.exe -> chạy build.bat để build lại
+  (dùng csc.exe có sẵn trong Windows).
+
+CHẾ ĐỘ
+  quick     ~5 phút   VRAM 1' + stress 3' + VRAM nóng 30s
+  standard  ~15 phút  VRAM 3' + stress 10' + VRAM nóng 1'     <- dùng khi nhận/trả máy
+  long      ~45 phút  VRAM 10' + stress 30' + VRAM nóng 3'    <- card cũ, nghi lỗi, card mua lại
+  vram      5 phút chỉ VRAM | stress 10 phút chỉ GPU | info chỉ thông tin + lịch sử lỗi
+
+TOOL TEST NHỮNG GÌ
+  1. VRAM: lấp ~90% VRAM trống, ghi/đọc 8 mẫu (address, checker, walking 1/0, random, solid),
+     báo offset + bit lệch. Chạy lại ngay sau stress (VRAM nóng hay lộ lỗi hơn).
+  2. GPU core: tính toán nặng 100% tải, so từng kết quả với lần chạy chuẩn -> sai 1 bit là FAIL.
+     Xen kẽ ghi/đọc VRAM trong lúc tải nặng.
+  3. Hiệu năng đầu vs cuối: tụt > 20% = GPU tự hạ xung (nhiệt/nguồn). Dùng được cho cả AMD.
+  4. Event Log Windows: TDR (Display 4101), lỗi nvlddmkm / amdkmdag, WHEA (PCIe) - 30 ngày + trong lúc test.
+
+PHÂN NHÁNH
+  NVIDIA nhánh A (GTX 10/16, RTX 20/30)  ngưỡng nhiệt: cảnh báo 83°C, lỗi 91°C
+     + thêm: power limit bị hạ (card đào coin), Resizable BAR (RTX 30), lưu ý GDDR6X RTX 3080/3090
+  NVIDIA nhánh B (RTX 40/50)             ngưỡng nhiệt: cảnh báo 84°C, lỗi 90°C
+     + thêm: ổn định công suất lúc full tải (đầu 12VHPWR/12V-2x6), PCIe x8 trên main Gen3,
+       Resizable BAR, kiểm ROP RTX 50
+  Chung NVIDIA (qua nvidia-smi): hãm xung HW thermal / HW power brake / SW thermal,
+     xung core, PCIe Gen/lane khi tải, quạt 0% khi nóng.
+  AMD: Windows không cho đọc nhiệt độ AMD -> tool dựa vào lỗi VRAM/tính toán + tụt hiệu năng
+     + Event Log; nhiệt độ xem thêm bằng Adrenalin (Ctrl+Shift+O).
+  Đời phân nhánh lấy theo tên card; với NVIDIA có compute capability từ nvidia-smi thì lấy theo đó.
+
+KẾT QUẢ
+  PASS = đạt | WARN = đạt nhưng cần xem lại mục cảnh báo | FAIL = không đạt
+  Mã thoát: 0 PASS, 1 WARN, 2 FAIL, 3 không chạy được.
+  Log: logs\GPUTest_<tên máy>_<thời gian>.txt  + file _samples.csv (nhiệt/tải/nguồn theo thời gian)
+
+GIỚI HẠN
+  - Không thay test hình 3D: lỗi artifact (sọc, chấm) cần xem màn hình khi chơi game/3DMark/FurMark.
+  - Không đọc được: hotspot / nhiệt VRAM NVIDIA (dùng HWiNFO), nhiệt độ AMD (dùng Adrenalin).
+  - GPU tích hợp (Intel/AMD APU): chỉ test 512 MB vì "VRAM" là RAM hệ thống.

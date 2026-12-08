@@ -1,0 +1,147 @@
+﻿
+=== THÔNG TIN =============================================================
+Máy         : DESKTOP-PT6B95P   |   Windows 10 Pro 22H2 (build 19045)
+Thời gian   : 2026-12-08 14:18:56   |   Chế độ: standard
+GPU         : NVIDIA GeForce GTX 1080  (VEN_10DE DEV_1B80)
+VRAM (DXGI) : 8,059 MB
+Driver      : 560.94   |   VBIOS: 86.04.60.00.60
+Compute cap : 6.1
+VRAM (smi)  : 8192 MiB
+Công suất   : limit 210.00 W | mặc định 210.00 W | max 220.00 W
+Xung max    : core 1961 MHz | mem 5005 MHz
+PCIe        : max Gen3 x16  (GPU hỗ trợ Gen3, mainboard Gen4)
+Báo hãm xung: clocks_event_reasons
+BAR1        : 256 MiB  => Resizable BAR TẮT
+Nhánh test  : NVIDIA - Nhánh A (GTX 10/16, RTX 20/30)
+Dòng chip   : Pascal (GTX 10)
+Giám sát    : nvidia-smi
+
+=== LỊCH SỬ LỖI DRIVER / PHẦN CỨNG (30 ngày) ==============================
+  [OK  ] Event Log 30 ngày: Không có lỗi driver đồ hoạ / WHEA
+DirectX feature level: 11.1
+
+=== VRAM TEST (NGUỘI) =====================================================
+Test 6,656 MB / ngân sách 7,291 MB (91% VRAM khả dụng). Chunk 128 MB x 52.
+  [00:10/03:00] đã xong   23 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  288.0 GB/s | tổng lỗi: 0
+  [00:20/03:00] đã xong   47 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.5 GB/s | tổng lỗi: 0
+  [00:30/03:00] đã xong   71 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  290.7 GB/s | tổng lỗi: 0
+  [00:40/03:00] đã xong   95 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  277.1 GB/s | tổng lỗi: 0
+  [00:50/03:00] đã xong  119 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.3 GB/s | tổng lỗi: 0
+  [01:00/03:00] đã xong  143 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  290.8 GB/s | tổng lỗi: 0
+  [01:10/03:00] đã xong  167 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  292.4 GB/s | tổng lỗi: 0
+  [01:20/03:00] đã xong  191 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  280.3 GB/s | tổng lỗi: 0
+  [01:31/03:00] đã xong  215 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  293.2 GB/s | tổng lỗi: 0
+  [01:41/03:00] đã xong  239 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.6 GB/s | tổng lỗi: 0
+  [01:51/03:00] đã xong  263 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.9 GB/s | tổng lỗi: 0
+  [02:01/03:00] đã xong  287 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.1 GB/s | tổng lỗi: 0
+  [02:11/03:00] đã xong  311 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  275.3 GB/s | tổng lỗi: 0
+  [02:21/03:00] đã xong  335 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.1 GB/s | tổng lỗi: 0
+  [02:31/03:00] đã xong  359 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  298.4 GB/s | tổng lỗi: 0
+  [02:42/03:00] đã xong  383 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  287.5 GB/s | tổng lỗi: 0
+  [02:52/03:00] đã xong  407 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  286.7 GB/s | tổng lỗi: 0
+  [03:00/03:00] đã xong  426 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  291.7 GB/s | tổng lỗi: 0
+  [OK  ] VRAM TEST (NGUỘI): 426 vòng x 8 mẫu trên 6,656 MB - không có lỗi bit (băng thông ghi ~301 GB/s)
+
+=== STRESS GPU (10 phút) - tính toán + kiểm tra kết quả + quét VRAM xen kẽ ===
+Hiệu chỉnh: 1,048,576 luồng x 4,869 vòng lặp / lần chạy
+VRAM xen kẽ: 8 x 128 MB
+  [00:00/10:00] Nhiệt 72°C | Tải 88% | Nguồn 147W/210W | Xung 1822MHz | Quạt 69% | PCIe Gen3x16 | Hiệu năng ... M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [00:10/10:00] Nhiệt 76°C | Tải 100% | Nguồn 218W/210W | Xung 1822MHz | Quạt 73% | PCIe Gen3x16 | Hiệu năng 70,724 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [00:20/10:00] Nhiệt 78°C | Tải 100% | Nguồn 211W/210W | Xung 1797MHz | Quạt 76% | PCIe Gen3x16 | Hiệu năng 69,841 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [00:30/10:00] Nhiệt 79°C | Tải 100% | Nguồn 209W/210W | Xung 1797MHz | Quạt 78% | PCIe Gen3x16 | Hiệu năng 70,403 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [00:40/10:00] Nhiệt 80°C | Tải 99% | Nguồn 207W/210W | Xung 1797MHz | Quạt 79% | PCIe Gen3x16 | Hiệu năng 70,307 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [00:50/10:00] Nhiệt 80°C | Tải 99% | Nguồn 174W/210W | Xung 1784MHz | Quạt 80% | PCIe Gen3x16 | Hiệu năng 68,630 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [01:00/10:00] Nhiệt 80°C | Tải 100% | Nguồn 208W/210W | Xung 1784MHz | Quạt 81% | PCIe Gen3x16 | Hiệu năng 69,805 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [01:10/10:00] Nhiệt 81°C | Tải 100% | Nguồn 212W/210W | Xung 1797MHz | Quạt 81% | PCIe Gen3x16 | Hiệu năng 69,891 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [01:20/10:00] Nhiệt 81°C | Tải 100% | Nguồn 209W/210W | Xung 1784MHz | Quạt 82% | PCIe Gen3x16 | Hiệu năng 69,783 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [01:31/10:00] Nhiệt 81°C | Tải 100% | Nguồn 212W/210W | Xung 1797MHz | Quạt 82% | PCIe Gen3x16 | Hiệu năng 69,852 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [01:41/10:00] Nhiệt 81°C | Tải 100% | Nguồn 204W/210W | Xung 1784MHz | Quạt 83% | PCIe Gen3x16 | Hiệu năng 69,588 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [01:51/10:00] Nhiệt 82°C | Tải 100% | Nguồn 210W/210W | Xung 1797MHz | Quạt 83% | PCIe Gen3x16 | Hiệu năng 68,735 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [02:01/10:00] Nhiệt 82°C | Tải 100% | Nguồn 208W/210W | Xung 1784MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 68,875 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [02:11/10:00] Nhiệt 82°C | Tải 100% | Nguồn 208W/210W | Xung 1784MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 69,877 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [02:21/10:00] Nhiệt 82°C | Tải 100% | Nguồn 196W/210W | Xung 1759MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 70,358 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [02:31/10:00] Nhiệt 82°C | Tải 100% | Nguồn 203W/210W | Xung 1771MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 69,583 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [02:41/10:00] Nhiệt 82°C | Tải 99% | Nguồn 187W/210W | Xung 1733MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 69,139 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [02:52/10:00] Nhiệt 82°C | Tải 98% | Nguồn 209W/210W | Xung 1784MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 69,794 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [03:02/10:00] Nhiệt 82°C | Tải 100% | Nguồn 203W/210W | Xung 1771MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 67,885 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [03:12/10:00] Nhiệt 82°C | Tải 99% | Nguồn 209W/210W | Xung 1784MHz | Quạt 84% | PCIe Gen3x16 | Hiệu năng 69,504 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [03:22/10:00] Nhiệt 82°C | Tải 96% | Nguồn 210W/210W | Xung 1822MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 69,219 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [03:32/10:00] Nhiệt 82°C | Tải 99% | Nguồn 217W/210W | Xung 1809MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 68,547 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [03:42/10:00] Nhiệt 82°C | Tải 99% | Nguồn 203W/210W | Xung 1771MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 69,910 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [03:52/10:00] Nhiệt 82°C | Tải 99% | Nguồn 211W/210W | Xung 1784MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 70,434 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL,PWR-CAP
+  [04:02/10:00] Nhiệt 82°C | Tải 99% | Nguồn 199W/210W | Xung 1771MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 69,848 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [04:13/10:00] Nhiệt 82°C | Tải 100% | Nguồn 208W/210W | Xung 1784MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 68,243 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [04:23/10:00] Nhiệt 82°C | Tải 99% | Nguồn 206W/210W | Xung 1771MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 69,553 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [04:33/10:00] Nhiệt 82°C | Tải 99% | Nguồn 201W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,731 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [04:43/10:00] Nhiệt 82°C | Tải 99% | Nguồn 204W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 68,950 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [04:53/10:00] Nhiệt 82°C | Tải 99% | Nguồn 200W/210W | Xung 1771MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 70,082 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [05:03/10:00] Nhiệt 82°C | Tải 98% | Nguồn 214W/210W | Xung 1809MHz | Quạt 85% | PCIe Gen3x16 | Hiệu năng 68,826 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [05:14/10:00] Nhiệt 82°C | Tải 99% | Nguồn 211W/210W | Xung 1784MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,765 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [05:24/10:00] Nhiệt 82°C | Tải 99% | Nguồn 201W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,579 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [05:34/10:00] Nhiệt 82°C | Tải 99% | Nguồn 209W/210W | Xung 1784MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,329 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [05:44/10:00] Nhiệt 82°C | Tải 100% | Nguồn 212W/210W | Xung 1797MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 70,002 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL,PWR-CAP
+  [05:54/10:00] Nhiệt 82°C | Tải 100% | Nguồn 211W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,572 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [06:04/10:00] Nhiệt 82°C | Tải 95% | Nguồn 203W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 68,513 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [06:14/10:00] Nhiệt 82°C | Tải 100% | Nguồn 204W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,270 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [06:24/10:00] Nhiệt 82°C | Tải 100% | Nguồn 200W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,943 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [06:34/10:00] Nhiệt 82°C | Tải 99% | Nguồn 202W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,190 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [06:45/10:00] Nhiệt 82°C | Tải 100% | Nguồn 203W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,270 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [06:55/10:00] Nhiệt 82°C | Tải 99% | Nguồn 202W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,177 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [07:05/10:00] Nhiệt 82°C | Tải 100% | Nguồn 199W/210W | Xung 1759MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 67,307 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [07:15/10:00] Nhiệt 82°C | Tải 99% | Nguồn 209W/210W | Xung 1797MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 67,329 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL,PWR-CAP
+  [07:25/10:00] Nhiệt 82°C | Tải 99% | Nguồn 215W/210W | Xung 1797MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 67,624 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL,PWR-CAP
+  [07:35/10:00] Nhiệt 82°C | Tải 99% | Nguồn 203W/210W | Xung 1771MHz | Quạt 87% | PCIe Gen3x16 | Hiệu năng 68,715 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [07:45/10:00] Nhiệt 82°C | Tải 96% | Nguồn 210W/210W | Xung 1822MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 67,455 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [07:55/10:00] Nhiệt 82°C | Tải 93% | Nguồn 194W/210W | Xung 1847MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 68,126 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL,PWR-CAP
+  [08:05/10:00] Nhiệt 82°C | Tải 97% | Nguồn 218W/210W | Xung 1822MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 67,640 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [08:16/10:00] Nhiệt 82°C | Tải 99% | Nguồn 207W/210W | Xung 1784MHz | Quạt 87% | PCIe Gen3x16 | Hiệu năng 67,834 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [08:26/10:00] Nhiệt 82°C | Tải 99% | Nguồn 211W/210W | Xung 1784MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,682 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [08:36/10:00] Nhiệt 82°C | Tải 100% | Nguồn 202W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 70,113 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [08:46/10:00] Nhiệt 82°C | Tải 96% | Nguồn 201W/210W | Xung 1759MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,192 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [08:56/10:00] Nhiệt 82°C | Tải 99% | Nguồn 210W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,756 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [09:06/10:00] Nhiệt 82°C | Tải 100% | Nguồn 204W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,379 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [09:17/10:00] Nhiệt 82°C | Tải 100% | Nguồn 210W/210W | Xung 1784MHz | Quạt 87% | PCIe Gen3x16 | Hiệu năng 68,549 M/s | Lỗi tính 0 | Lỗi VRAM 0
+  [09:27/10:00] Nhiệt 82°C | Tải 100% | Nguồn 211W/210W | Xung 1784MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,614 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [09:37/10:00] Nhiệt 82°C | Tải 100% | Nguồn 210W/210W | Xung 1771MHz | Quạt 86% | PCIe Gen3x16 | Hiệu năng 69,182 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL
+  [09:47/10:00] Nhiệt 82°C | Tải 99% | Nguồn 215W/210W | Xung 1797MHz | Quạt 87% | PCIe Gen3x16 | Hiệu năng 69,212 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: SW-THERMAL,PWR-CAP
+  [09:57/10:00] Nhiệt 82°C | Tải 99% | Nguồn 212W/210W | Xung 1784MHz | Quạt 87% | PCIe Gen3x16 | Hiệu năng 70,099 M/s | Lỗi tính 0 | Lỗi VRAM 0 | HÃM: PWR-CAP
+  [OK  ] Stress tính toán: 2698 chu kỳ, 0 lỗi tính toán (GPU core tính đúng khi tải nặng)
+  [OK  ] VRAM khi tải nặng: 0 lỗi
+
+=== VRAM TEST (NÓNG - ngay sau stress) ====================================
+Test 5,632 MB / ngân sách 7,291 MB (77% VRAM khả dụng). Chunk 128 MB x 44.
+  [00:10/01:00] đã xong   27 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  296.1 GB/s | tổng lỗi: 0
+  [00:20/01:00] đã xong   56 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  295.5 GB/s | tổng lỗi: 0
+  [00:30/01:00] đã xong   85 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  297.3 GB/s | tổng lỗi: 0
+  [00:40/01:00] đã xong  114 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  296.6 GB/s | tổng lỗi: 0
+  [00:51/01:00] đã xong  143 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  294.7 GB/s | tổng lỗi: 0
+  [01:00/01:00] đã xong  169 vòng x 8 mẫu (address, checker, walking 1/0, random, solid) | ghi  298.8 GB/s | tổng lỗi: 0
+  [OK  ] VRAM TEST (NÓNG - ngay sau stress): 169 vòng x 8 mẫu trên 5,632 MB - không có lỗi bit (băng thông ghi ~302 GB/s)
+
+=== LỖI DRIVER TRONG LÚC TEST =============================================
+  [OK  ] Event Log (lúc test): Không có lỗi driver đồ hoạ / WHEA
+
+=== ĐÁNH GIÁ THEO NHÁNH: NVIDIA - Nhánh A (GTX 10/16, RTX 20/30) ==========
+  [OK  ] Ổn định hiệu năng: Đầu 69,535 -> cuối 68,820 M/s (-1.0%)
+  [OK  ] Tải GPU: Trung bình 99%
+  [WARN] Nhiệt độ core: Max 83°C, TB 82°C (ngưỡng nhánh: cảnh báo 83, lỗi 91) - vệ sinh, thay keo/pad, kiểm tra quạt
+  [OK  ] Công suất: TB 203W, max 226W / limit 210W
+  [WARN] Hãm xung: SW thermal (125 mẫu) - driver hạ xung vì nhiệt
+  [INFO] Chạm power limit: 102/261 mẫu - bình thường khi full tải
+  [OK  ] Xung core: TB 1784 MHz / max 1961 MHz (91%)
+  [OK  ] PCIe link: Khi tải: Gen3 x16 (tối đa Gen3 x16)
+  [OK  ] Quạt: Max 87%
+
+=== KIỂM TRA TAY BỔ SUNG (NVIDIA - Nhánh A (GTX 10/16, RTX 20/30)) ========
+  - Card 10/16/20/30 thường đã 4-9 năm: nhiệt > 80°C khi quạt > 70% => thay keo tản nhiệt + pad VRAM.
+  - Nghe quạt: tiếng rè/lạch cạch = hỏng bạc đạn. Quan sát cánh quạt có quay đều khi tải không.
+  - Card cũ/ đã qua đào coin: xem chân PCIe có ố/oxy hoá, ốc tản nhiệt có dấu tháo, VBIOS có bị mod (GPU-Z).
+  - Kết luận cuối nên kèm 1 test hình (game/3DMark/FurMark 10 phút) để bắt lỗi artifact hiển thị (sọc, chấm, nhấp nháy).
+
+=== KẾT LUẬN ==============================================================
+  [WARN] Nhiệt độ core: Max 83°C, TB 82°C (ngưỡng nhánh: cảnh báo 83, lỗi 91) - vệ sinh, thay keo/pad, kiểm tra quạt
+  [WARN] Hãm xung: SW thermal (125 mẫu) - driver hạ xung vì nhiệt
+
+  >>> NVIDIA GeForce GTX 1080 : ĐẠT CÓ CẢNH BÁO (WARN) <<<
+
+Log: C:\Users\Qitek\Downloads\GPU_Test_Tool\logs\GPUTest_DESKTOP-PT6B95P_20261208_141856.txt
